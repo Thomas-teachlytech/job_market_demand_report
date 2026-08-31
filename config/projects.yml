@@ -1,0 +1,27 @@
+# Maps each TeachlyTech portfolio-library project to the skills it teaches.
+# The dashboard's "By Skill" tab uses this to recommend what to build next.
+projects:
+  - name: "A1 · Job Market Demand Report"
+    roles: [Data Analyst, Analytics Engineer, AI Engineer]
+    teaches: [Python, pandas, SQL, "ETL / ELT", "Data Visualization", Streamlit, LLMs, "Prompt Engineering", "A/B Testing"]
+  - name: "A2 · ATS Pipeline & Warehouse"
+    roles: [Data Engineer, Analytics Engineer]
+    teaches: [Python, SQL, dbt, Airflow, Snowflake, "Data Modeling", "Data Warehousing", "ETL / ELT", Git]
+  - name: "A3 · Product Analytics Dashboard"
+    roles: [Data Analyst, Product Analyst]
+    teaches: ["Product Analytics", SQL, Tableau, "Power BI", "KPIs / Metrics", "Data Storytelling", Excel]
+  - name: "A4 · Experimentation Platform"
+    roles: [Data Scientist]
+    teaches: ["A/B Testing", "Statistical Modeling", Python, "Statistical Modeling", "Time Series"]
+  - name: "A5 · RAG Knowledge Assistant"
+    roles: [AI Engineer, ML Engineer]
+    teaches: [LLMs, RAG, "Vector Databases", Embeddings, LangChain, "Prompt Engineering", "Model Evaluation", "OpenAI API"]
+  - name: "A6 · ML Model Deployment Service"
+    roles: [ML Engineer]
+    teaches: [Python, Docker, Kubernetes, "Model Deployment", MLflow, "CI/CD", AWS, FastAPI]
+  - name: "A7 · Forecasting Toolkit"
+    roles: [Data Scientist, Analytics Engineer]
+    teaches: ["Time Series", Python, "Statistical Modeling", pandas, "Data Visualization"]
+  - name: "A8 · Streaming Data Pipeline"
+    roles: [Data Engineer]
+    teaches: [Kafka, Spark, Python, "ETL / ELT", AWS, "Data Modeling"]

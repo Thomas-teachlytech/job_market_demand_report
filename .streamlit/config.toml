@@ -1,0 +1,6 @@
+[server]
+headless = true
+runOnSave = true
+
+[theme]
+primaryColor = "#4C78A8"

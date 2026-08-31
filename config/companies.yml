@@ -1,0 +1,32 @@
+# Company job boards to pull, grouped by ATS. Slugs verified 2026-08-31.
+# Add your own targets here, then re-run:  python -m src.collect --sources ats
+greenhouse:
+  - stripe
+  - databricks
+  - anthropic
+  - datadog
+  - reddit
+  - coinbase
+  - instacart
+  - gitlab
+  - affirm
+  - toast
+  - samsara
+  - block
+  - pinterest
+  - waymo
+  - cloudflare
+ashby:
+  - openai
+  - snowflake
+  - notion
+  - plaid
+  - ramp
+  - cohere
+  - perplexity
+  - benchling
+  - confluent
+lever:
+  - spotify
+  - palantir
+  - gopuff

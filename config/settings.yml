@@ -1,0 +1,47 @@
+# Collection settings.
+
+# Only keep postings whose title matches one of these (case-insensitive substring).
+# Keeps ATS pulls focused on data/AI roles instead of every job at the company.
+title_keywords:
+  - data
+  - analyst
+  - analytics
+  - machine learning
+  - ml
+  - ai
+  - genai
+  - llm
+  - artificial intelligence
+  - scientist
+  - statistician
+  - statistical
+  - business intelligence
+  - insights
+  - research engineer
+  - research scientist
+  - decision scien
+  - quantitative
+
+# drop postings whose title doesn't map to a known data/AI role cluster
+drop_other_roles: true
+
+hn:
+  # how many recent "Who is hiring?" monthly threads to pull
+  months: 6
+  # keywords to search within each thread
+  queries:
+    - data engineer
+    - data scientist
+    - data analyst
+    - machine learning
+    - analytics
+
+usajobs:
+  # occupation series to pull from the Historic JOA API (all no-auth)
+  series:
+    "1560": Data Science
+    "1529": Mathematical Statistician
+    "1530": Statistician
+    "1515": Operations Research
+  # how many months back
+  months: 12

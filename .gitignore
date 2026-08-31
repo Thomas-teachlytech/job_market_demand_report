@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+.streamlit/secrets.toml
+data/collect.log
+data/streamlit.log
+data/skill_cache.json
+data/raw_cache/

@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-08-31T14:58:18+00:00",
+  "row_count": 1636,
+  "sources": [
+    "ashby",
+    "greenhouse",
+    "hn",
+    "lever",
+    "usajobs"
+  ],
+  "source_counts": {
+    "usajobs": 750,
+    "greenhouse": 467,
+    "ashby": 195,
+    "hn": 192,
+    "lever": 32
+  },
+  "role_counts": {
+    "Data Scientist": 419,
+    "Data Analyst": 347,
+    "ML Engineer": 207,
+    "AI Engineer": 194,
+    "Statistician": 165,
+    "ML / AI Researcher": 119,
+    "Data Engineer": 98,
+    "Data / Analytics Manager": 63,
+    "Analytics Engineer": 14,
+    "Operations Research Analyst": 6,
+    "BI Developer": 4
+  },
+  "date_range": [
+    "2020-04-13",
+    "2026-08-31"
+  ],
+  "extractor": "dictionary",
+  "dataset_sha256_16": "47198c85616ec529",
+  "salary_disclosure_rate": 0.586
+}

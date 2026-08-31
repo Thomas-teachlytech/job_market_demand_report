@@ -1,0 +1,724 @@
+{
+  "data": [
+    {
+      "usajobsControlNumber": 768239400,
+      "hiringAgencyCode": "NV24",
+      "hiringAgencyName": "Naval Sea Systems Command",
+      "hiringDepartmentCode": "NV",
+      "hiringDepartmentName": "Department of the Navy",
+      "agencyLevel": 2,
+      "agencyLevelSort": "Department of the Navy\\Naval Sea Systems Command",
+      "appointmentType": "Permanent",
+      "workSchedule": "Full-time",
+      "payScale": "ND",
+      "salaryType": "Per Year",
+      "vendor": "USASTAFFING",
+      "travelRequirement": "Occasional travel",
+      "teleworkEligible": "N",
+      "serviceType": "Competitive",
+      "securityClearanceRequired": "Y",
+      "securityClearance": "Sensitive Compartmented Information",
+      "whoMayApply": null,
+      "announcementClosingTypeCode": "01",
+      "announcementClosingTypeDescription": "Closing Date",
+      "positionOpenDate": "2024-01-02",
+      "positionCloseDate": "2024-01-19",
+      "positionExpireDate": null,
+      "announcementNumber": "ST-12261137-24-REM",
+      "hiringSubelementName": "Naval Undersea Warfare Center, Division Keyport (NUWCDK)",
+      "positionTitle": "MANAGER",
+      "minimumGrade": "5",
+      "maximumGrade": "5",
+      "promotionPotential": "None",
+      "minimumSalary": 103080.0,
+      "maximumSalary": 184638.0,
+      "supervisoryStatus": "Y",
+      "drugTestRequired": "N",
+      "relocationExpensesReimbursed": "N",
+      "totalOpenings": "1",
+      "disableAppyOnline": "N",
+      "positionOpeningStatus": "Candidate selected",
+      "hiringpaths": [
+        {
+          "hiringPath": "Internal to an agency"
+        },
+        {
+          "hiringPath": "Career transition (CTAP, ICTAP, RPL)"
+        },
+        {
+          "hiringPath": "Land and base management"
+        },
+        {
+          "hiringPath": "Special authorities"
+        },
+        {
+          "hiringPath": "Veterans"
+        },
+        {
+          "hiringPath": "Military spouses"
+        }
+      ],
+      "jobcategories": [
+        {
+          "series": "1560"
+        },
+        {
+          "series": "0801"
+        }
+      ],
+      "positionlocations": [
+        {
+          "positionLocationCity": "Ford Island",
+          "positionLocationState": "Hawaii",
+          "positionLocationCountry": "United States"
+        }
+      ]
+    },
+    {
+      "usajobsControlNumber": 768272900,
+      "hiringAgencyCode": "ARAP",
+      "hiringAgencyName": "U.S. Military Entrance Processing Command",
+      "hiringDepartmentCode": "AR",
+      "hiringDepartmentName": "Department of the Army",
+      "agencyLevel": 2,
+      "agencyLevelSort": "Department of the Army\\U.S. Military Entrance Processing Command",
+      "appointmentType": "Permanent",
+      "workSchedule": "Full-time",
+      "payScale": "GS",
+      "salaryType": "Per Year",
+      "vendor": "USASTAFFING",
+      "travelRequirement": "25% or less",
+      "teleworkEligible": "N",
+      "serviceType": "Competitive",
+      "securityClearanceRequired": "N",
+      "securityClearance": "Not Required",
+      "whoMayApply": null,
+      "announcementClosingTypeCode": "01",
+      "announcementClosingTypeDescription": "Closing Date",
+      "positionOpenDate": "2024-01-02",
+      "positionCloseDate": "2024-01-17",
+      "positionExpireDate": null,
+      "announcementNumber": "DABR247974071617",
+      "hiringSubelementName": "HQ, USMEPCOM is located on the shore of Lake Michigan, 45 minutes north of Chicago.",
+      "positionTitle": "Data Scientist",
+      "minimumGrade": "13",
+      "maximumGrade": "13",
+      "promotionPotential": "None",
+      "minimumSalary": 115439.0,
+      "maximumSalary": 150075.0,
+      "supervisoryStatus": "N",
+      "drugTestRequired": "N",
+      "relocationExpensesReimbursed": "N",
+      "totalOpenings": null,
+      "disableAppyOnline": "N",
+      "positionOpeningStatus": "Candidate selected",
+      "hiringpaths": [
+        {
+          "hiringPath": "Veterans"
+        },
+        {
+          "hiringPath": "Individuals with disabilities"
+        },
+        {
+          "hiringPath": "Military spouses"
+        },
+        {
+          "hiringPath": "Federal employees - Competitive service"
+        },
+        {
+          "hiringPath": "Career transition (CTAP, ICTAP, RPL)"
+        },
+        {
+          "hiringPath": "Land and base management"
+        }
+      ],
+      "jobcategories": [
+        {
+          "series": "1560"
+        }
+      ],
+      "positionlocations": [
+        {
+          "positionLocationCity": "North Chicago",
+          "positionLocationState": "Illinois",
+          "positionLocationCountry": "United States"
+        }
+      ]
+    },
+    {
+      "usajobsControlNumber": 768301900,
+      "hiringAgencyCode": "ARAP",
+      "hiringAgencyName": "U.S. Military Entrance Processing Command",
+      "hiringDepartmentCode": "AR",
+      "hiringDepartmentName": "Department of the Army",
+      "agencyLevel": 2,
+      "agencyLevelSort": "Department of the Army\\U.S. Military Entrance Processing Command",
+      "appointmentType": "Permanent",
+      "workSchedule": "Full-time",
+      "payScale": "GS",
+      "salaryType": "Per Year",
+      "vendor": "USASTAFFING",
+      "travelRequirement": "25% or less",
+      "teleworkEligible": "N",
+      "serviceType": "Competitive",
+      "securityClearanceRequired": "N",
+      "securityClearance": "Not Required",
+      "whoMayApply": null,
+      "announcementClosingTypeCode": "01",
+      "announcementClosingTypeDescription": "Closing Date",
+      "positionOpenDate": "2024-01-02",
+      "positionCloseDate": "2024-01-17",
+      "positionExpireDate": null,
+      "announcementNumber": "DABR247974071618HW",
+      "hiringSubelementName": "HQ, USMEPCOM is located on the shore of Lake Michigan, 45 minutes north of Chicago.",
+      "positionTitle": "Data Scientist",
+      "minimumGrade": "13",
+      "maximumGrade": "13",
+      "promotionPotential": "None",
+      "minimumSalary": 115439.0,
+      "maximumSalary": 150075.0,
+      "supervisoryStatus": "N",
+      "drugTestRequired": "N",
+      "relocationExpensesReimbursed": "N",
+      "totalOpenings": null,
+      "disableAppyOnline": "N",
+      "positionOpeningStatus": "Candidate selected",
+      "hiringpaths": [
+        {
+          "hiringPath": "The public"
+        }
+      ],
+      "jobcategories": [
+        {
+          "series": "1560"
+        }
+      ],
+      "positionlocations": [
+        {
+          "positionLocationCity": "North Chicago",
+          "positionLocationState": "Illinois",
+          "positionLocationCountry": "United States"
+        }
+      ]
+    },
+    {
+      "usajobsControlNumber": 768585900,
+      "hiringAgencyCode": "HE38",
+      "hiringAgencyName": "National Institutes of Health",
+      "hiringDepartmentCode": "HE",
+      "hiringDepartmentName": "Department of Health and Human Services",
+      "agencyLevel": 2,
+      "agencyLevelSort": "Department of Health and Human Services\\National Institutes of Health",
+      "appointmentType": "Permanent",
+      "workSchedule": "Full-time",
+      "payScale": "GS",
+      "salaryType": "Per Year",
+      "vendor": "USASTAFFING",
+      "travelRequirement": "Not required",
+      "teleworkEligible": "N",
+      "serviceType": "Excepted",
+      "securityClearanceRequired": "Y",
+      "securityClearance": "Other",
+      "whoMayApply": null,
+      "announcementClosingTypeCode": "01",
+      "announcementClosingTypeDescription": "Closing Date",
+      "positionOpenDate": "2024-01-08",
+      "positionCloseDate": "2024-01-12",
+      "positionExpireDate": null,
+      "announcementNumber": "NIH-RG-24-12249541",
+      "hiringSubelementName": null,
+      "positionTitle": "Recent Graduate (Data Scientist)",
+      "minimumGrade": "7",
+      "maximumGrade": "9",
+      "promotionPotential": "13",
+      "minimumSalary": 49025.0,
+      "maximumSalary": 97034.0,
+      "supervisoryStatus": "N",
+      "drugTestRequired": "N",
+      "relocationExpensesReimbursed": "N",
+      "totalOpenings": null,
+      "disableAppyOnline": "N",
+      "positionOpeningStatus": "Candidate selected",
+      "hiringpaths": [
+        {
+          "hiringPath": "Recent graduates"
+        }
+      ],
+      "jobcategories": [
+        {
+          "series": "1560"
+        }
+      ],
+      "positionlocations": [
+        {
+          "positionLocationCity": "NIH - US Locations",
+          "positionLocationState": null,
+          "positionLocationCountry": "United States"
+        },
+        {
+          "positionLocationCity": "Montgomery County",
+          "positionLocationState": "Maryland",
+          "positionLocationCountry": "United States"
+        }
+      ]
+    },
+    {
+      "usajobsControlNumber": 768797200,
+      "hiringAgencyCode": "HSAA",
+      "hiringAgencyName": "DHS Headquarters",
+      "hiringDepartmentCode": "HS",
+      "hiringDepartmentName": "Department of Homeland Security",
+      "agencyLevel": 2,
+      "agencyLevelSort": "Department of Homeland Security\\DHS Headquarters",
+      "appointmentType": "Permanent",
+      "workSchedule": "Full-time",
+      "payScale": "GS",
+      "salaryType": "Per Year",
+      "vendor": "USASTAFFING",
+      "travelRequirement": "Occasional travel",
+      "teleworkEligible": "N",
+      "serviceType": "Competitive",
+      "securityClearanceRequired": "Y",
+      "securityClearance": "Secret",
+      "whoMayApply": null,
+      "announcementClosingTypeCode": "03",
+      "announcementClosingTypeDescription": "Applicant Cut-Off",
+      "positionOpenDate": "2024-01-04",
+      "positionCloseDate": "2024-01-10",
+      "positionExpireDate": "2024-01-10",
+      "announcementNumber": "DHA-12211220-24-CRSO",
+      "hiringSubelementName": "Office of the Chief Readiness Support Officer",
+      "positionTitle": "Data Scientist",
+      "minimumGrade": "12",
+      "maximumGrade": "13",
+      "promotionPotential": "13",
+      "minimumSalary": 94199.0,
+      "maximumSalary": 145617.0,
+      "supervisoryStatus": "N",
+      "drugTestRequired": "N",
+      "relocationExpensesReimbursed": "N",
+      "totalOpenings": "2",
+      "disableAppyOnline": "N",
+      "positionOpeningStatus": "Candidate selected",
+      "hiringpaths": [
+        {
+          "hiringPath": "The public"
+        },
+        {
+          "hiringPath": "Career transition (CTAP, ICTAP, RPL)"
+        }
+      ],
+      "jobcategories": [
+        {
+          "series": "1560"
+        }
+      ],
+      "positionlocations": [
+        {
+          "positionLocationCity": "Springfield",
+          "positionLocationState": "Virginia",
+          "positionLocationCountry": "United States"
+        }
+      ]
+    },
+    {
+      "usajobsControlNumber": 768894800,
+      "hiringAgencyCode": "VATA",
+      "hiringAgencyName": "Veterans Health Administration",
+      "hiringDepartmentCode": "VA",
+      "hiringDepartmentName": "Department of Veterans Affairs",
+      "agencyLevel": 2,
+      "agencyLevelSort": "Department of Veterans Affairs\\Veterans Health Administration",
+      "appointmentType": "Permanent",
+      "workSchedule": "Full-time",
+      "payScale": "GS",
+      "salaryType": "Per Year",
+      "vendor": "USASTAFFING",
+      "travelRequirement": "25% or less",
+      "teleworkEligible": "N",
+      "serviceType": "Competitive",
+      "securityClearanceRequired": "Y",
+      "securityClearance": "Other",
+      "whoMayApply": null,
+      "announcementClosingTypeCode": "01",
+      "announcementClosingTypeDescription": "Closing Date",
+      "positionOpenDate": "2024-01-04",
+      "positionCloseDate": "2024-01-16",
+      "positionExpireDate": null,
+      "announcementNumber": "CBTD-12228282-24-SM",
+      "hiringSubelementName": null,
+      "positionTitle": "Data Scientist- NEPEC",
+      "minimumGrade": "13",
+      "maximumGrade": "13",
+      "promotionPotential": "None",
+      "minimumSalary": 121485.0,
+      "maximumSalary": 157934.0,
+      "supervisoryStatus": "N",
+      "drugTestRequired": "N",
+      "relocationExpensesReimbursed": "N",
+      "totalOpenings": "6",
+      "disableAppyOnline": "N",
+      "positionOpeningStatus": "Candidate selected",
+      "hiringpaths": [
+        {
+          "hiringPath": "Internal to an agency"
+        }
+      ],
+      "jobcategories": [
+        {
+          "series": "1560"
+        }
+      ],
+      "positionlocations": [
+        {
+          "positionLocationCity": "West Haven",
+          "positionLocationState": "Connecticut",
+          "positionLocationCountry": "United States"
+        }
+      ]
+    },
+    {
+      "usajobsControlNumber": 769346500,
+      "hiringAgencyCode": "HSAD",
+      "hiringAgencyName": "U.S. Secret Service",
+      "hiringDepartmentCode": "HS",
+      "hiringDepartmentName": "Department of Homeland Security",
+      "agencyLevel": 2,
+      "agencyLevelSort": "Department of Homeland Security\\U.S. Secret Service",
+      "appointmentType": "Permanent",
+      "workSchedule": "Full-time",
+      "payScale": "GS",
+      "salaryType": "Per Year",
+      "vendor": "USASTAFFING",
+      "travelRequirement": "25% or less",
+      "teleworkEligible": "N",
+      "serviceType": "Competitive",
+      "securityClearanceRequired": "Y",
+      "securityClearance": "Top Secret",
+      "whoMayApply": null,
+      "announcementClosingTypeCode": "01",
+      "announcementClosingTypeDescription": "Closing Date",
+      "positionOpenDate": "2024-01-09",
+      "positionCloseDate": "2024-01-16",
+      "positionExpireDate": null,
+      "announcementNumber": "DE-12184959-24-MC",
+      "hiringSubelementName": "Office and Professional Responsibility (RES)",
+      "positionTitle": "Data Scientist (Insider Threat)",
+      "minimumGrade": "13",
+      "maximumGrade": "13",
+      "promotionPotential": "None",
+      "minimumSalary": 117962.0,
+      "maximumSalary": 153354.0,
+      "supervisoryStatus": "N",
+      "drugTestRequired": "N",
+      "relocationExpensesReimbursed": "N",
+      "totalOpenings": "1",
+      "disableAppyOnline": "N",
+      "positionOpeningStatus": "Candidate selected",
+      "hiringpaths": [
+        {
+          "hiringPath": "The public"
+        },
+        {
+          "hiringPath": "Career transition (CTAP, ICTAP, RPL)"
+        }
+      ],
+      "jobcategories": [
+        {
+          "series": "1560"
+        }
+      ],
+      "positionlocations": [
+        {
+          "positionLocationCity": "Washington",
+          "positionLocationState": "District of Columbia",
+          "positionLocationCountry": "United States"
+        }
+      ]
+    },
+    {
+      "usajobsControlNumber": 769655300,
+      "hiringAgencyCode": "AF",
+      "hiringAgencyName": null,
+      "hiringDepartmentCode": "AF",
+      "hiringDepartmentName": "Department of the Air Force",
+      "agencyLevel": 1,
+      "agencyLevelSort": "Department of the Air Force",
+      "appointmentType": "Permanent",
+      "workSchedule": "Full-time",
+      "payScale": "NH",
+      "salaryType": "Per Year",
+      "vendor": "USASTAFFING",
+      "travelRequirement": "Occasional travel",
+      "teleworkEligible": "N",
+      "serviceType": "Competitive",
+      "securityClearanceRequired": "Y",
+      "securityClearance": "Sensitive Compartmented Information",
+      "whoMayApply": null,
+      "announcementClosingTypeCode": "01",
+      "announcementClosingTypeDescription": "Closing Date",
+      "positionOpenDate": "2024-01-04",
+      "positionCloseDate": "2024-09-30",
+      "positionExpireDate": null,
+      "announcementNumber": "K-24-1560-PAQ-ACQDEMO-JC",
+      "hiringSubelementName": null,
+      "positionTitle": "DATA SCIENTIST",
+      "minimumGrade": "2",
+      "maximumGrade": "3",
+      "promotionPotential": "3",
+      "minimumSalary": 88177.0,
+      "maximumSalary": 102180.0,
+      "supervisoryStatus": "N",
+      "drugTestRequired": "N",
+      "relocationExpensesReimbursed": "N",
+      "totalOpenings": null,
+      "disableAppyOnline": "N",
+      "positionOpeningStatus": "Applications under review",
+      "hiringpaths": [
+        {
+          "hiringPath": "The public"
+        },
+        {
+          "hiringPath": "Students"
+        },
+        {
+          "hiringPath": "Recent graduates"
+        }
+      ],
+      "jobcategories": [
+        {
+          "series": "1560"
+        }
+      ],
+      "positionlocations": [
+        {
+          "positionLocationCity": "Los Angeles",
+          "positionLocationState": "California",
+          "positionLocationCountry": "United States"
+        }
+      ]
+    },
+    {
+      "usajobsControlNumber": 769677300,
+      "hiringAgencyCode": "ARAT",
+      "hiringAgencyName": "U.S. Army Test and Evaluation Command",
+      "hiringDepartmentCode": "AR",
+      "hiringDepartmentName": "Department of the Army",
+      "agencyLevel": 2,
+      "agencyLevelSort": "Department of the Army\\U.S. Army Test and Evaluation Command",
+      "appointmentType": "Permanent",
+      "workSchedule": "Full-time",
+      "payScale": "GS",
+      "salaryType": "Per Year",
+      "vendor": "USASTAFFING",
+      "travelRequirement": "25% or less",
+      "teleworkEligible": "N",
+      "serviceType": "Competitive",
+      "securityClearanceRequired": "Y",
+      "securityClearance": "Secret",
+      "whoMayApply": null,
+      "announcementClosingTypeCode": "01",
+      "announcementClosingTypeDescription": "Closing Date",
+      "positionOpenDate": "2024-01-09",
+      "positionCloseDate": "2024-06-30",
+      "positionExpireDate": "2024-02-06",
+      "announcementNumber": "CHAG24867700946HDF",
+      "hiringSubelementName": null,
+      "positionTitle": "Engineers/Scientists/Mathematics/Statistics",
+      "minimumGrade": "5",
+      "maximumGrade": "13",
+      "promotionPotential": "14",
+      "minimumSalary": 39576.0,
+      "maximumSalary": 181216.0,
+      "supervisoryStatus": "N",
+      "drugTestRequired": "N",
+      "relocationExpensesReimbursed": "N",
+      "totalOpenings": "Many",
+      "disableAppyOnline": "Y",
+      "positionOpeningStatus": "Job canceled",
+      "hiringpaths": [
+        {
+          "hiringPath": "The public"
+        }
+      ],
+      "jobcategories": [
+        {
+          "series": "1560"
+        },
+        {
+          "series": "1550"
+        },
+        {
+          "series": "1529"
+        },
+        {
+          "series": "1520"
+        },
+        {
+          "series": "1515"
+        },
+        {
+          "series": "1340"
+        },
+        {
+          "series": "1320"
+        },
+        {
+          "series": "1310"
+        },
+        {
+          "series": "1301"
+        },
+        {
+          "series": "0861"
+        },
+        {
+          "series": "0855"
+        },
+        {
+          "series": "0854"
+        },
+        {
+          "series": "0850"
+        },
+        {
+          "series": "0830"
+        },
+        {
+          "series": "0806"
+        },
+        {
+          "series": "0801"
+        },
+        {
+          "series": "0403"
+        },
+        {
+          "series": "0401"
+        }
+      ],
+      "positionlocations": [
+        {
+          "positionLocationCity": "Redstone Arsenal",
+          "positionLocationState": "Alabama",
+          "positionLocationCountry": "United States"
+        },
+        {
+          "positionLocationCity": "Fort Greely",
+          "positionLocationState": "Alaska",
+          "positionLocationCountry": "United States"
+        },
+        {
+          "positionLocationCity": "Fort Huachuca",
+          "positionLocationState": "Arizona",
+          "positionLocationCountry": "United States"
+        },
+        {
+          "positionLocationCity": "Yuma Proving Ground",
+          "positionLocationState": "Arizona",
+          "positionLocationCountry": "United States"
+        },
+        {
+          "positionLocationCity": "Aberdeen Proving Ground",
+          "positionLocationState": "Maryland",
+          "positionLocationCountry": "United States"
+        },
+        {
+          "positionLocationCity": "Dugway Proving Ground",
+          "positionLocationState": "Utah",
+          "positionLocationCountry": "United States"
+        },
+        {
+          "positionLocationCity": "White Sands Missile Range",
+          "positionLocationState": "New Mexico",
+          "positionLocationCountry": "United States"
+        },
+        {
+          "positionLocationCity": "Fort Hood",
+          "positionLocationState": "Texas",
+          "positionLocationCountry": "United States"
+        }
+      ]
+    },
+    {
+      "usajobsControlNumber": 769992100,
+      "hiringAgencyCode": "ARAT",
+      "hiringAgencyName": "U.S. Army Test and Evaluation Command",
+      "hiringDepartmentCode": "AR",
+      "hiringDepartmentName": "Department of the Army",
+      "agencyLevel": 2,
+      "agencyLevelSort": "Department of the Army\\U.S. Army Test and Evaluation Command",
+      "appointmentType": "Permanent",
+      "workSchedule": "Full-time",
+      "payScale": "NH",
+      "salaryType": "Per Year",
+      "vendor": "USASTAFFING",
+      "travelRequirement": "Occasional travel",
+      "teleworkEligible": "N",
+      "serviceType": "Competitive",
+      "securityClearanceRequired": "Y",
+      "securityClearance": "Secret",
+      "whoMayApply": null,
+      "announcementClosingTypeCode": "01",
+      "announcementClosingTypeDescription": "Closing Date",
+      "positionOpenDate": "2024-01-10",
+      "positionCloseDate": "2024-01-19",
+      "positionExpireDate": null,
+      "announcementNumber": "CHAG248105350723",
+      "hiringSubelementName": "U.S. Army Evaluation Center",
+      "positionTitle": "Interdisciplinary",
+      "minimumGrade": "4",
+      "maximumGrade": "4",
+      "promotionPotential": "None",
+      "minimumSalary": 139395.0,
+      "maximumSalary": 191900.0,
+      "supervisoryStatus": "N",
+      "drugTestRequired": "N",
+      "relocationExpensesReimbursed": "N",
+      "totalOpenings": "1",
+      "disableAppyOnline": "N",
+      "positionOpeningStatus": "Candidate selected",
+      "hiringpaths": [
+        {
+          "hiringPath": "Federal employees - Competitive service"
+        },
+        {
+          "hiringPath": "Career transition (CTAP, ICTAP, RPL)"
+        },
+        {
+          "hiringPath": "Land and base management"
+        },
+        {
+          "hiringPath": "Veterans"
+        },
+        {
+          "hiringPath": "Military spouses"
+        }
+      ],
+      "jobcategories": [
+        {
+          "series": "1560"
+        },
+        {
+          "series": "1530"
+        },
+        {
+          "series": "1520"
+        },
+        {
+          "series": "1515"
+        },
+        {
+          "series": "0801"
+        }
+      ],
+      "positionlocations": [
+        {
+          "positionLocationCity": "Aberdeen Proving Ground",
+          "positionLocationState": "Maryland",
+          "positionLocationCountry": "United States"
+        }
+      ]
+    }
+  ]
+}
